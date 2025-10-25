@@ -1,0 +1,12 @@
+C:\Users\Admin\source\repos\TimersProject\bin\Debug\TimersProject.exe.config
+C:\Users\Admin\source\repos\TimersProject\bin\Debug\TimersProject.exe
+C:\Users\Admin\source\repos\TimersProject\bin\Debug\TimersProject.pdb
+C:\Users\Admin\source\repos\TimersProject\bin\Debug\TimersProject.xml
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.vbproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.Form1.resources
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.Resources.resources
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.vbproj.GenerateResource.cache
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.exe
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.xml
+C:\Users\Admin\source\repos\TimersProject\obj\Debug\TimersProject.pdb
